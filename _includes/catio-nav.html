@@ -1,0 +1,21 @@
+<header class="site-header">
+	<div class="masthead">
+		<a class="brand-logo" href="{{ '/' | relative_url }}" aria-label="Eugene Catio home">
+			{% if site.bobolink_emblem_url %}
+				<img src="{{ site.bobolink_emblem_url | escape }}" onerror="this.onerror=null;this.src='{{ '/assets/images/bobolink-emblem.webp' | relative_url }}'" alt="" width="62" height="62">
+			{% else %}
+				<img src="{{ '/assets/images/bobolink-emblem.webp' | relative_url }}" alt="" width="62" height="62">
+			{% endif %}
+			<span class="brand-type">EUGENE CATIO<small>By {{ site.data.business.name | escape }}</small></span>
+		</a>
+		<button class="menu-toggle" type="button" aria-controls="nav" aria-expanded="false">Menu ☰</button>
+		<nav class="navigation" id="nav" aria-label="Catio navigation">
+			{% for item in site.data.catio_navigation %}
+				<a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.label | escape }}</a>
+			{% endfor %}
+			<a class="main-site" href="{{ site.bobolink_url | escape }}/">Main site</a>
+			<a class="nav-cta" href="#contact">Contact</a>
+			<div class="nav-meta">{{ site.data.business.location }} · Oregon CCB #{{ site.data.business.ccb }}</div>
+		</nav>
+	</div>
+</header>

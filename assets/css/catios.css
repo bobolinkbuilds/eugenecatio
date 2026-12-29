@@ -1,14 +1,14 @@
+/*
+ * Eugene Catio: specialty layout and overrides.
+ * Shared foundation: Bobolink's unchanged dark editorial stylesheet
+ * at https://bobolinkbuilds.com/css/style.css (bundled fallback: bobolink-base.css).
+ * The shared palette, body type and base rules come from that stylesheet.
+ * EC retains its own lighter accent and specialty layouts.
+ */
+
 :root {
-	--navy: #14232f;
-	--charcoal: #262326;
-	--cream: #f1ebdf;
-	--muted: #c1c8c7;
-	--cedar: #80563b;
+	--charcoal: var(--deep);
 	--accent: #d4a17d;
-	--line: rgba(241,235,223,.19);
-	--bs-body-font-family: Arial,Helvetica,sans-serif;
-	--bs-body-bg: var(--navy);
-	--bs-body-color: var(--cream);
 }
 
 *,*:before,*:after {
@@ -16,15 +16,10 @@
 }
 
 html {
-	scroll-behavior: smooth;
 	scroll-padding-top: 2rem;
 }
 
 body {
-	margin: 0;
-	background: var(--navy);
-	color: var(--cream);
-	font-family: Arial,Helvetica,sans-serif;
 	font-size: 16px;
 	line-height: 1.7;
 }
@@ -165,6 +160,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible {
 }
 
 .nav-cta,.button {
+	margin-left: 0;
 	display: inline-flex;
 	align-items: center;
 	justify-content: center;
@@ -203,6 +199,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible {
 }
 
 .hero {
+	padding: 0;
 	display: grid;
 	grid-template-columns: minmax(0, .88fr) minmax(0,1.12fr);
 	align-items: stretch;
@@ -211,8 +208,21 @@ a:focus-visible,button:focus-visible,summary:focus-visible {
 }
 
 .hero-copy {
+	display: block;
 	padding: clamp(50px,6vw,95px) clamp(25px,5vw,80px) clamp(50px,6vw,95px) clamp(24px,5vw,75px);
 	align-self: center;
+}
+
+.hero h1 {
+	font-size: clamp(2.9rem,5.3vw,5.5rem);
+	line-height: 1.08;
+	letter-spacing: -.055em;
+	margin: 0;
+	max-width: none;
+}
+
+.hero .eyebrow {
+	color: var(--accent);
 }
 
 .hero h1 em {
@@ -288,6 +298,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible {
 }
 
 .section-title {
+	font-size: inherit;
 	display: flex;
 	justify-content: space-between;
 	gap: 2rem;
@@ -374,6 +385,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible {
 }
 
 .field-row {
+	border-top: 0;
 	display: grid;
 	grid-template-columns: minmax(105px,32%) 1fr;
 	gap: 14px;
@@ -382,6 +394,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible {
 }
 
 .field-row dt {
+	font-family: inherit;
+	margin: 0;
 	font-size: .72rem;
 	letter-spacing: .07em;
 	text-transform: uppercase;
@@ -390,6 +404,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible {
 }
 
 .field-row dd {
+	line-height: inherit;
 	margin: 0;
 	font-size: .91rem;
 	color: var(--muted);
