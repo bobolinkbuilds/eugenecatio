@@ -2,6 +2,8 @@ title: Eugene Catio
 description: Custom window catios and screened patio enclosures designed and built in Eugene, Oregon by Bobolink Construction LLC.
 url: "https://eugenecatio.com"
 baseurl: ""
+# Google Analytics 4 (production site only).
+google_analytics_id: G-MG50ED04Q9
 # Shared brand resources from the Bobolink Construction website.
 # Leave either asset URL null to use the bundled fallback explicitly.
 bobolink_url: "https://bobolinkbuilds.com"

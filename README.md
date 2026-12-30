@@ -22,6 +22,10 @@ Open http://localhost:4000/. The shared layouts and includes were adapted from B
 - To refresh the local stylesheet fallback, copy the latest dark editorial stylesheet from Bobolink’s css folder over `assets/css/bobolink-base.css` without modifying it.
 - The primary Bobolink site is linked via `bobolink_url`. EC project photography remains local so the specialty website is independent of changes to BB's project pages.
 
+## Analytics
+
+Google Analytics 4 uses the `google_analytics_id` in `_config.yml` and the shared `_includes/analytics.html` template. It loads only in production builds on the public Eugene Catio domain, not on localhost or the Bobolink website. Advertising signals and ad personalization are disabled in the tag. The `contact_click` event records email, phone or text link clicks using the `contact_method` parameter; it indicates contact intent, not a completed call or email. After publishing, open the public site and verify traffic in GA4 Realtime. Eugene Catio has a separate property and measurement ID from Bobolink Construction.
+
 ## Publishing
 
 1. Publish this repository in GitHub Desktop (public if using free GitHub Pages).
